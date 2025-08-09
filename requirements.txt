@@ -1,0 +1,7 @@
+playwright
+nest_asyncio
+getindianname
+pyppeteer
+pyppeteer-stealth
+indian-names
+webdriver-manager
